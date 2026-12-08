@@ -200,20 +200,6 @@ Le reste du code pourrait alors rester identique, à condition que les deux fabr
 - **Produits indisponibles :** une fabrique peut avoir besoin de rejeter un produit qui ne fait pas partie de sa famille.
 - **Sur-modélisation :** le patron n'est pertinent que si plusieurs familles d'objets sont réellement nécessaires.
 
-## 6. État actuel du projet
-
-Le package `fr.amu.iut.santavillage.factory` existe déjà, mais aucune fabrique abstraite n'y est actuellement implémentée.
-
-Les éléments nécessaires à une implémentation sont déjà présents :
-
-- les produits abstraits `Character` et `Building`;
-- les catégories `Humanoid` et `Creature`;
-- plusieurs personnages concrets;
-- plusieurs bâtiments concrets;
-- un package destiné spécifiquement aux fabriques.
-
-La fabrique pourra être implémentée comme une étape ultérieure de l'application.
-
 ## 7. Conclusion
 
 Dans la simulation du village du Père Noël, la Fabrique abstraite permettrait de centraliser la création des personnages et des bâtiments.
