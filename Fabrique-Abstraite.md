@@ -40,7 +40,6 @@ Les fabriques concrètes peuvent ainsi produire des familles de personnages adap
 
 La classe `Building` représente le produit abstrait commun à tous les bâtiments. Le projet contient actuellement plusieurs produits concrets :
 
-- `House`;
 - `SantaHouse`;
 - `ClockTower`.
 
