@@ -200,7 +200,7 @@ Le reste du code pourrait alors rester identique, à condition que les deux fabr
 - **Produits indisponibles :** une fabrique peut avoir besoin de rejeter un produit qui ne fait pas partie de sa famille.
 - **Sur-modélisation :** le patron n'est pertinent que si plusieurs familles d'objets sont réellement nécessaires.
 
-## 7. Conclusion
+## 6. Conclusion
 
 Dans la simulation du village du Père Noël, la Fabrique abstraite permettrait de centraliser la création des personnages et des bâtiments.
 
