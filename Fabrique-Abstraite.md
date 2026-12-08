@@ -208,7 +208,7 @@ Elle favoriserait une architecture extensible si plusieurs familles d'objets dev
 
 Dans l'état actuel du projet, le patron constitue une possibilité d'architecture. Son utilisation devra être justifiée par l'existence de plusieurs familles d'objets réellement distinctes.
 
-## 8. Références
+## 7. Références
 
 - [Refactoring.Guru – Abstract Factory](https://refactoring.guru/design-patterns/abstract-factory)
 - [Documentation Java – Oracle](https://docs.oracle.com/en/java/)
