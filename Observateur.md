@@ -133,3 +133,4 @@ Il permet ainsi de séparer la production d'un événement des réactions qu'il 
 - [Refactoring.Guru – Observer](https://refactoring.guru/design-patterns/observer)
 - [Documentation Java – Oracle](https://docs.oracle.com/en/java/)
 - [Sfeir.dev - Observateur](https://www.sfeir.dev/back/design-patterns-comportementaux-observateur/)
+- [chatgpt.com - Template Wiki](https://chatgpt.com/share/6b1afd9e-516c-83eb-9521-cc672584bb5c)
